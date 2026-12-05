@@ -17,7 +17,7 @@ T1_DECODE = 1
 T2_EXECUTE = 2
 T3_MEMORY = 3
 T4_INTERRUPT = 4
-T4_SAVE_PS = 5
+T4_SAVE_SR = 5
 T3_RESTORE_PC = 6
 
 STEP_NAMES = {
@@ -26,7 +26,7 @@ STEP_NAMES = {
     T2_EXECUTE: "T2 EXEC",
     T3_MEMORY: "T3 MEM/WB",
     T4_INTERRUPT: "T4 SAVE PC",
-    T4_SAVE_PS: "T4 SAVE PS",
+    T4_SAVE_SR: "T4 SAVE SR",
     T3_RESTORE_PC: "T3 IRET PC",
 }
 
@@ -66,7 +66,7 @@ class ControlUnit:
         self.stall_ticks = 0
 
         self.int_active = False
-        self.saved_ps = 0
+        self.saved_sr = 0
 
         self.step_label = STEP_NAMES[T0_FETCH]
 
@@ -137,8 +137,8 @@ class ControlUnit:
         elif self.step == T4_INTERRUPT:
             self.interrupt_fetch()
 
-        elif self.step == T4_SAVE_PS:
-            self.start_memory_access(self.dp.sp, write=True, value=self.saved_ps)
+        elif self.step == T4_SAVE_SR:
+            self.start_memory_access(self.dp.sp, write=True, value=self.saved_sr)
 
         elif self.step == T3_RESTORE_PC:
             self.start_memory_access(self.dp.sp + 2 * WORD_SIZE)
@@ -401,20 +401,20 @@ class ControlUnit:
     def complete_memory_access(self) -> None:
         if self.mem_op == "write":
             self.cache.write(self.mem_addr, self.mem_value)
-            if self.step in (T4_INTERRUPT, T4_SAVE_PS) or self.op in (
+            if self.step in (T4_INTERRUPT, T4_SAVE_SR) or self.op in (
                 Opcode.PUSH,
                 Opcode.CALL,
             ):
                 self.dp.sp -= WORD_SIZE
 
             if self.step == T4_INTERRUPT:
-                self.step = T4_SAVE_PS
+                self.step = T4_SAVE_SR
 
-            elif self.step == T4_SAVE_PS:
+            elif self.step == T4_SAVE_SR:
                 self.dp.pc = WORD_SIZE
                 self.step = T0_FETCH
                 logging.info(
-                    "[такт %d] PC и PS сохранены в стек, переход на вектор",
+                    "[такт %d] PC и SR сохранены в стек, переход на вектор",
                     self.current_tick,
                 )
 
@@ -434,14 +434,14 @@ class ControlUnit:
 
         elif self.step == T3_RESTORE_PC:
             self.dp.sp += 2 * WORD_SIZE
-            self.dp.status_register = self.saved_ps
+            self.dp.status_register = self.saved_sr
             self.next_pc = value
             self.int_active = False
             logging.info("[такт %d] Выход из прерывания с IRET", self.current_tick)
             self.finish_instruction()
 
         elif self.op == Opcode.IRET:
-            self.saved_ps = value
+            self.saved_sr = value
             self.step = T3_RESTORE_PC
 
         else:
@@ -465,7 +465,7 @@ class ControlUnit:
         if not self.check_stack(2):
             return
 
-        self.saved_ps = self.dp.status_register
+        self.saved_sr = self.dp.status_register
         self.dp.flag_ie = 0
         self.int_active = True
 
