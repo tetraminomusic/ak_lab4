@@ -97,20 +97,24 @@ def test_golden(golden, tmp_path, caplog):
 
     # Симуляция
     expect_fault = golden.get("in_expect_fault", False)
+
     with caplog.at_level(logging.DEBUG):
-        try:
+        if expect_fault:
+            with pytest.raises(RuntimeError) as exc_info:
+                run_simulation(
+                    str(bin_file),
+                    schedule,
+                    max_ticks=max_ticks,
+                    sources=sources,
+                )
+            assert str(exc_info.value) == golden.out["out_fault"]
+        else:
             output, _ = run_simulation(
                 str(bin_file),
                 schedule,
                 max_ticks=max_ticks,
                 sources=sources,
             )
-        except RuntimeError as error:
-            if not expect_fault:
-                raise
-            assert str(error) == golden.out["out_fault"]
-        else:
-            assert not expect_fault, "Ожидалась ошибка симуляции"
             assert output == golden.out["out_stdout"]
 
     # Сверка с эталоном
