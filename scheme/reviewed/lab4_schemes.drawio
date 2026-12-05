@@ -1,6 +1,6 @@
 <mxfile host="Electron" pages="3">
   <diagram id="new-data-path" name="1 · DataPath">
-    <mxGraphModel dx="2719" dy="1792" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2508.6" pageHeight="1500.8" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="521" dy="344" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2508.6" pageHeight="1500.8" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -97,7 +97,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="line7" edge="1" parent="1" source="pc4_wire_joint" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;exitX=0.5;exitY=0.5;exitPerimeter=0;entryX=-0.001;entryY=0.116;entryDx=0;entryDy=0;entryPerimeter=0;" target="write_mux" value="PC + 4">
-          <mxGeometry relative="1" x="0.7408" as="geometry">
+          <mxGeometry relative="1" x="0.8179" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="850" y="400.9" />
@@ -106,7 +106,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="line8" edge="1" parent="1" source="pcj" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;exitX=0.5;exitY=0.5;entryX=-0.002;entryY=0.318;exitPerimeter=0;entryPerimeter=0;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryDx=0;entryDy=0;" target="write_mux" value="PC_Out">
-          <mxGeometry relative="1" x="0.8083" y="-1" as="geometry">
+          <mxGeometry relative="1" x="0.8529" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="616" y="437.3" />
@@ -282,7 +282,7 @@
           <mxGeometry relative="1" x="-0.1" y="-12" as="geometry" />
         </mxCell>
         <mxCell id="line38" edge="1" parent="1" source="rfb" style="edgeStyle=none;rounded=0;html=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;exitX=0.500000000;exitY=0.500000000;exitPerimeter=0;entryX=0.000000000;entryY=0.555308752;entryPerimeter=0;" target="write_mux" value="Read B">
-          <mxGeometry relative="1" x="0.8023" as="geometry">
+          <mxGeometry relative="1" x="0.8679" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="1480" y="654.4" />
@@ -329,7 +329,8 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="line46" edge="1" parent="1" source="status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;exitX=0.5;exitY=0;entryX=0.000000000;entryY=0.837960906;entryPerimeter=0;exitDx=0;exitDy=0;" target="write_mux" value="saved_sr">
-          <mxGeometry relative="1" x="0.9337" y="-10" as="geometry">
+          <mxGeometry relative="1" x="0.9175" y="1" as="geometry">
+            <mxPoint as="offset" />
             <Array as="points">
               <mxPoint x="2055.5" y="620" />
               <mxPoint x="1120" y="620" />
@@ -589,7 +590,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="ak-lab4-3" name="3 · Cache">
-    <mxGraphModel dx="1105" dy="729" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1470" pageHeight="804" background="#ffffff" math="0" shadow="0">
+    <mxGraphModel dx="2140" dy="1411" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1470" pageHeight="804" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
