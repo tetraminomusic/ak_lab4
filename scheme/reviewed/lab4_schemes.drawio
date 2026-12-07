@@ -1,13 +1,13 @@
-<mxfile host="Electron" pages="3">
-  <diagram id="new-data-path" name="1 · DataPath">
-    <mxGraphModel dx="521" dy="344" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2508.6" pageHeight="1500.8" background="#ffffff" math="0" shadow="0">
+<mxfile host="Electron" pages="2">
+  <diagram id="new-data-path" name="1 · Процессор">
+    <mxGraphModel dx="2012" dy="1326" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="2508.6" pageHeight="1500.8" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="pc_mux" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;fillOpacity=100;" value="PC&amp;nbsp;&lt;div&gt;MUX&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px; text-align: left;&quot;&gt;(sel_pc)&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="189.28" width="74.02" x="350" y="126.56" as="geometry" />
         </mxCell>
-        <mxCell id="pc" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;PC&lt;/b&gt;" vertex="1">
+        <mxCell id="pc" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;PC&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(latch_pc)&lt;/span&gt;" vertex="1">
           <mxGeometry height="73.92" width="94.35" x="471.75" y="206.08" as="geometry" />
         </mxCell>
         <mxCell id="pc4" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#d5e8d4;strokeColor=#82b366;fillOpacity=100;" value="PC + 4" vertex="1">
@@ -19,13 +19,13 @@
         <mxCell id="addr_mux" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;fillOpacity=100;" value="Address MUX&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;addr_sel&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="138.88" width="111" x="1240.42" y="138" as="geometry" />
         </mxCell>
-        <mxCell id="request" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="Запрос памяти" vertex="1">
+        <mxCell id="request" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;Контроллер&lt;br&gt;памяти&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(latch_req)&lt;/span&gt;" vertex="1">
           <mxGeometry height="150.08" width="244.2" x="1454.1" y="132.4" as="geometry" />
         </mxCell>
-        <mxCell id="memory" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;fillOpacity=100;" value="Кеш" vertex="1">
+        <mxCell id="memory" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;fillOpacity=100;" value="&lt;b&gt;Кеш и RAM&lt;/b&gt;" vertex="1">
           <mxGeometry height="150.08" width="271.95" x="1839.82" y="138" as="geometry" />
         </mxCell>
-        <mxCell id="stack" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="SP" vertex="1">
+        <mxCell id="stack" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="SP&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(sp_latch)&lt;/span&gt;" vertex="1">
           <mxGeometry height="76.16" width="130.98" x="930.18" y="46.8" as="geometry" />
         </mxCell>
         <mxCell id="write_mux" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;fillOpacity=100;" value="Write Data&amp;nbsp;&lt;div&gt;MUX&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;font style=&quot;font-size: 12px;&quot;&gt;mem_data_sel&lt;/font&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
@@ -40,10 +40,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="ir" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;IR&lt;/b&gt;" vertex="1">
+        <mxCell id="ir" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;IR&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(latch_ir)&lt;/span&gt;" vertex="1">
           <mxGeometry height="76.16" width="155.4" x="160" y="489.99999999999994" as="geometry" />
         </mxCell>
-        <mxCell id="rf" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;fillOpacity=100;" value="Регистровый файл" vertex="1">
+        <mxCell id="rf" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;fillOpacity=100;" value="Регистровый файл&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(reg_write)&lt;/span&gt;" vertex="1">
           <mxGeometry height="260" width="222" x="1140" y="730" as="geometry" />
         </mxCell>
         <mxCell id="wb" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#fff2cc;strokeColor=#d6b656;fillOpacity=100;" value="Writeback&amp;nbsp;&lt;div&gt;MUX&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;(reg_data_sel)&lt;/span&gt;&lt;/div&gt;" vertex="1">
@@ -52,7 +52,7 @@
         <mxCell id="pin" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;fillOpacity=100;" value="Входной порт&lt;br&gt;&lt;span style=&quot;font-size:15px&quot;&gt;порт 0&lt;/span&gt;" vertex="1">
           <mxGeometry height="78.4" width="162.06" x="580" y="1044" as="geometry" />
         </mxCell>
-        <mxCell id="status" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;SR&lt;/b&gt;" vertex="1">
+        <mxCell id="status" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;rounded=1;arcSize=18;fillColor=#e1d5e7;strokeColor=#9673a6;fillOpacity=100;" value="&lt;b&gt;SR&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(sr_write, IE_we)&lt;/span&gt;" vertex="1">
           <mxGeometry height="64.8" width="111" x="2000" y="940" as="geometry" />
         </mxCell>
         <mxCell id="pcj" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;ellipse;strokeColor=#222222;fillColor=#222222;fillOpacity=100;" value="" vertex="1">
@@ -129,20 +129,10 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="line12" edge="1" parent="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#4b8a57;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;exitX=0.25;exitY=1;entryX=0.33636363636363636;entryY=0;entryPerimeter=1;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;exitDx=0;exitDy=0;" target="request" value="">
-          <mxGeometry relative="1" x="0.6577" y="-10" as="geometry">
-            <mxPoint x="1356.8574999999998" y="99.88" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-25" connectable="0" parent="line12" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;text-align: left; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;mem_read,mem_write,latch_req&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.5535" as="geometry">
-            <mxPoint as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="line13" edge="1" parent="1" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#4b8a57;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;exitX=0.9181818181818182;exitY=0;exitPerimeter=1;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;" value="">
           <mxGeometry relative="1" y="-10" as="geometry">
-            <mxPoint x="1640.0000000000002" y="132.15999999999997" as="sourcePoint" />
-            <mxPoint x="1640" y="89.76" as="targetPoint" />
+            <mxPoint x="1576.2000000000003" y="132.39999999999998" as="sourcePoint" />
+            <mxPoint x="1576.2" y="90" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mUJHI2DryBnKlfjQpUnc-24" connectable="0" parent="line13" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;text-align: left; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;addr_ok&lt;/span&gt;" vertex="1">
@@ -240,11 +230,6 @@
             <mxPoint x="76.1" y="564.85" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="line28" edge="1" parent="1" source="ir" style="edgeStyle=none;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#4b8a57;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5000000000000011;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5000000000000007;entryPerimeter=0;" value="&lt;span style=&quot;font-size: 15px; text-align: left; white-space: normal; background-color: rgb(236, 236, 236);&quot;&gt;opcode&lt;/span&gt;">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="400" y="528.08" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="line32" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;entryX=0;entryY=0.3869399830938292;entryPerimeter=0;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryDx=0;entryDy=0;exitX=0.5;exitY=0.5;exitPerimeter=0;" target="pc_mux" value="imm32">
           <mxGeometry relative="1" x="0.8638" y="10" as="geometry">
             <mxPoint as="offset" />
@@ -291,21 +276,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="line41" edge="1" parent="1" source="mUJHI2DryBnKlfjQpUnc-16" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=0.394;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;" target="addr_mux" value="">
-          <mxGeometry relative="1" x="0.961" y="3" as="geometry">
-            <mxPoint as="offset" />
-            <Array as="points">
-              <mxPoint x="1764.8" y="1300" />
-              <mxPoint x="2350" y="1300" />
-              <mxPoint x="2350" y="40" />
-              <mxPoint x="1100" y="40" />
-              <mxPoint x="1100" y="172.7" />
-            </Array>
-            <mxPoint x="1765" y="1031.2" as="sourcePoint" />
-            <mxPoint x="1150" y="70" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="line42" edge="1" parent="1" source="mUJHI2DryBnKlfjQpUnc-16" style="rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;exitX=0.402;exitY=0;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryX=-0.013;entryY=0.86;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;entryPerimeter=0;exitPerimeter=0;" target="wb" value="ALU_Out">
+        <mxCell id="line42" edge="1" parent="1" source="mUJHI2DryBnKlfjQpUnc-16" style="rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;exitX=0.402;exitY=0;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryX=-0.013;entryY=0.86;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;exitDx=0;exitDy=0;entryPerimeter=0;exitPerimeter=0;" target="wb" value="ALU_Out[31:0]">
           <mxGeometry relative="1" x="0.9192" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -350,23 +321,10 @@
             <mxPoint x="2030" y="1010" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="line55" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#4b8a57;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;entryX=1;entryY=0.25;entryDx=0;entryDy=0;" target="status" value="">
-          <mxGeometry relative="1" x="-0.2812" y="-12" as="geometry">
-            <Array as="points">
-              <mxPoint x="2200" y="956.2" />
-            </Array>
-            <mxPoint x="2200" y="920" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-27" connectable="0" parent="line55" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;color: rgb(53, 104, 73); background-color: rgb(236, 236, 236);&quot;&gt;sr_sel, sr_write,&lt;/span&gt;&lt;br style=&quot;padding: 0px; margin: 0px; color: rgb(53, 104, 73); background-color: rgb(236, 236, 236);&quot;&gt;&lt;span style=&quot;color: rgb(53, 104, 73); background-color: rgb(236, 236, 236);&quot;&gt;IE_we, IE_in&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.3705" y="-1" as="geometry">
-            <mxPoint x="3" y="-25" as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="pc4_wire_joint" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;ellipse;strokeColor=#222222;fillColor=#222222;fillOpacity=100;" value="" vertex="1">
           <mxGeometry height="6.72" width="6.66" x="846.67" y="125.64" as="geometry" />
         </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-9" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;fillOpacity=100;" value="Выходной порт&lt;br&gt;&lt;span style=&quot;font-size:15px&quot;&gt;порт 1&lt;/span&gt;" vertex="1">
+        <mxCell id="mUJHI2DryBnKlfjQpUnc-9" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;fillOpacity=100;" value="Выходной порт&lt;br&gt;&lt;span style=&quot;font-size:15px&quot;&gt;порт 1&lt;/span&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px;font-weight:normal&quot;&gt;(port_out_write)&lt;/span&gt;" vertex="1">
           <mxGeometry height="77.28" width="215.34" x="1372.33" y="1031.3600000000001" as="geometry" />
         </mxCell>
         <mxCell id="mUJHI2DryBnKlfjQpUnc-10" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=18;fontColor=#172638;strokeWidth=2;ellipse;strokeColor=#222222;fillColor=#222222;fillOpacity=100;" value="" vertex="1">
@@ -452,23 +410,13 @@
             <mxPoint x="660" y="989" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-29" connectable="0" parent="pin_request_to_cu" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;color: rgb(53, 104, 73); background-color: rgb(236, 236, 236);&quot;&gt;dev_signal → CU&lt;/span&gt;" vertex="1">
+        <mxCell id="mUJHI2DryBnKlfjQpUnc-29" connectable="0" parent="pin_request_to_cu" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;color: rgb(53, 104, 73); background-color: rgb(236, 236, 236);&quot;&gt;dev_signal&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="-0.0516" y="2" as="geometry">
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="rf_to_pout" edge="1" parent="1" source="rfb" style="edgeStyle=none;rounded=0;html=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;exitX=0.500000000;exitY=0.500000000;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="mUJHI2DryBnKlfjQpUnc-9" value="Read B">
           <mxGeometry relative="1" x="0.73" y="23" as="geometry" />
-        </mxCell>
-        <mxCell id="pout_write_wire" edge="1" parent="1" style="edgeStyle=none;rounded=0;html=1;strokeWidth=2;strokeColor=#4b8a57;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;exitX=1.000000000;exitY=0.500000000;exitPerimeter=0;entryX=0.000000000;entryY=0.502070393;entryPerimeter=0;" target="mUJHI2DryBnKlfjQpUnc-9" value="">
-          <mxGeometry relative="1" x="-0.1" y="-12" as="geometry">
-            <mxPoint x="1284" y="1070.0000000000002" as="sourcePoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-26" connectable="0" parent="pout_write_wire" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;color: rgb(53, 104, 73); text-align: right; background-color: rgb(236, 236, 236);&quot;&gt;port_out_write&lt;/span&gt;" vertex="1">
-          <mxGeometry relative="1" x="-0.51" y="1" as="geometry">
-            <mxPoint x="-10" y="1" as="offset" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="sr_flags_to_cu" edge="1" parent="1" source="status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeWidth=2;strokeColor=#4b8a57;dashed=1;dashPattern=6 4;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;endArrow=block;endFill=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;" value="">
           <mxGeometry relative="1" x="0.1681" y="-12" as="geometry">
@@ -479,7 +427,7 @@
             <mxPoint x="2200" y="1040" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-28" connectable="0" parent="sr_flags_to_cu" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;color: rgb(53, 104, 73); text-align: left; background-color: rgb(236, 236, 236);&quot;&gt;NZVC, IE → CU&lt;/span&gt;" vertex="1">
+        <mxCell id="mUJHI2DryBnKlfjQpUnc-28" connectable="0" parent="sr_flags_to_cu" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;" value="&lt;span style=&quot;color: rgb(53, 104, 73); text-align: left; background-color: rgb(236, 236, 236);&quot;&gt;NZVC, IE&lt;/span&gt;" vertex="1">
           <mxGeometry relative="1" x="0.325" y="-1" as="geometry">
             <mxPoint y="17" as="offset" />
           </mxGeometry>
@@ -492,7 +440,7 @@
             <mxPoint x="2290" y="770" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="mUJHI2DryBnKlfjQpUnc-22" edge="1" parent="1" source="mUJHI2DryBnKlfjQpUnc-16" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=0.394;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;" target="addr_mux" value="ALU_Addr">
+        <mxCell id="mUJHI2DryBnKlfjQpUnc-22" edge="1" parent="1" source="mUJHI2DryBnKlfjQpUnc-16" style="edgeStyle=segmentEdgeStyle;rounded=0;html=1;orthogonalLoop=1;strokeWidth=2;strokeColor=#202020;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;endArrow=block;endFill=1;jumpStyle=arc;jumpSize=8;fillOpacity=100;entryX=0;entryY=0.25;entryDx=0;entryDy=0;exitX=0.394;exitY=-0.004;exitDx=0;exitDy=0;exitPerimeter=0;" target="addr_mux" value="ALU_Addr[32:0]">
           <mxGeometry relative="1" x="0.9595" y="3" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
@@ -506,90 +454,55 @@
             <mxPoint x="1240" y="173" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-      </root>
-    </mxGraphModel>
-  </diagram>
-  <diagram id="cu" name="2 · Control Unit">
-    <mxGraphModel dx="1548" dy="1020" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1312.5" pageHeight="763.2" background="#ffffff" math="0" shadow="0">
-      <root>
-        <mxCell id="0" />
-        <mxCell id="1" parent="0" />
-        <mxCell id="core" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=21;" value="&lt;div&gt;Hardwired Control&lt;/div&gt;" vertex="1">
-          <mxGeometry height="371" width="409.5" x="362.25" y="137.8" as="geometry" />
+        <mxCell id="cu_logic" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=21;" value="&lt;b&gt;Control Unit&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;Hardwired Control&lt;/span&gt;" vertex="1">
+          <mxGeometry height="112" width="280" x="450" y="470" as="geometry" />
         </mxCell>
-        <mxCell id="opcode" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;align=right;" value="IR[31:24]" vertex="1">
-          <mxGeometry height="44.52" width="254.1" x="47.25" y="150.52" as="geometry" />
+        <mxCell id="cu_state" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;arcSize=12;" value="&lt;b&gt;Регистр состояния CU&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="240" x="470" y="628" as="geometry" />
         </mxCell>
-        <mxCell id="opcode-core" edge="1" parent="1" source="opcode" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.09428571;" target="core">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="ir_opcode_to_cu" edge="1" parent="1" source="ir" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=1.000000000;exitY=0.500000000;exitPerimeter=0;entryX=0.000000000;entryY=0.518571429;entryPerimeter=0;" target="cu_logic" value="IR[31:24]">
+          <mxGeometry relative="1" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="flags" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;align=right;" value="SR&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(NZVC + EI)&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="44.52" width="254.1" x="47.25" y="222.6" as="geometry" />
+        <mxCell id="cu_current_state" edge="1" parent="1" source="cu_state" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=0.125000000;exitY=0.000000000;exitPerimeter=0;entryX=0.178571429;entryY=1.000000000;entryPerimeter=0;" target="cu_logic" value="">
+          <mxGeometry relative="1" x="-0.4" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="flags-core" edge="1" parent="1" source="flags" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#000000;exitX=1;exitY=0.5;entryX=0;entryY=0.28857143;" target="core">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cu_next_state" edge="1" parent="1" source="cu_logic" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=0.821428571;exitY=1.000000000;exitPerimeter=0;entryX=0.875000000;entryY=0.000000000;entryPerimeter=0;" target="cu_state" value="">
+          <mxGeometry relative="1" x="0.4" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="device" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;align=right;" value="dev_signal&amp;nbsp;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(Запрос устройства)&lt;/font&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="44.52" width="254.1" x="47.25" y="294.68" as="geometry" />
+        <mxCell id="current_state_label" parent="1" style="text;html=0;fillColor=none;strokeColor=none;align=right;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172638;" value="Текущее" vertex="1">
+          <mxGeometry height="27" width="92" x="398" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="device-core" edge="1" parent="1" source="device" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.5;entryX=0;entryY=0.48285714;" target="core">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="next_state_label" parent="1" style="text;html=0;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172638;" value="Следующее" vertex="1">
+          <mxGeometry height="27" width="115" x="690" y="590" as="geometry" />
         </mxCell>
-        <mxCell id="valid" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;align=right;" value="addr_ok" vertex="1">
-          <mxGeometry height="44.52" width="254.1" x="47.25" y="366.76" as="geometry" />
+        <mxCell id="cu_in_sr" parent="1" style="text;html=0;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172638;" value="NZVC, IE" vertex="1">
+          <mxGeometry height="22" width="126" x="774" y="477" as="geometry" />
         </mxCell>
-        <mxCell id="valid-core" edge="1" parent="1" source="valid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.5;entryX=0;entryY=0.67714286;" target="core">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cu_signal_sr" edge="1" parent="1" source="cu_in_sr" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=0.000000000;exitY=0.500000000;exitPerimeter=0;entryX=1.000000000;entryY=0.160714286;entryPerimeter=0;" target="cu_logic" value="">
+          <mxGeometry relative="1" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="ready" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;align=right;" value="ready" vertex="1">
-          <mxGeometry height="44.52" width="254.1" x="47.25" y="438.84" as="geometry" />
+        <mxCell id="cu_in_dev" parent="1" style="text;html=0;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172638;" value="dev_signal" vertex="1">
+          <mxGeometry height="22" width="126" x="774" y="502" as="geometry" />
         </mxCell>
-        <mxCell id="ready-core" edge="1" parent="1" source="ready" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.5;entryX=0;entryY=0.87142857;" target="core">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cu_signal_dev" edge="1" parent="1" source="cu_in_dev" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=0.000000000;exitY=0.500000000;exitPerimeter=0;entryX=1.000000000;entryY=0.383928571;entryPerimeter=0;" target="cu_logic" value="">
+          <mxGeometry relative="1" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="fetch" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;" value="Выборка и PC&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;sel_pc, latch_pc, latch_ir&lt;/span&gt;" vertex="1">
-          <mxGeometry height="78.44" width="367.5" x="857.85" y="137.8" as="geometry" />
+        <mxCell id="cu_in_addr" parent="1" style="text;html=0;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172638;" value="addr_ok" vertex="1">
+          <mxGeometry height="22" width="126" x="774" y="527" as="geometry" />
         </mxCell>
-        <mxCell id="core-fetch" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.10571429;entryX=0;entryY=0.5;" target="fetch">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="cu_signal_addr" edge="1" parent="1" source="cu_in_addr" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=0.000000000;exitY=0.500000000;exitPerimeter=0;entryX=1.000000000;entryY=0.607142857;entryPerimeter=0;" target="cu_logic" value="">
+          <mxGeometry relative="1" y="-12" as="geometry" />
         </mxCell>
-        <mxCell id="exec" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;" value="Регистровый файл и ALU&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;read_a_sel, read_b_sel, alu_src_sel, alu_op&lt;br&gt;reg_data_sel, reg_write&lt;/span&gt;" vertex="1">
-          <mxGeometry height="78.44" width="367.5" x="857.85" y="230.02" as="geometry" />
+        <mxCell id="cu_in_ready" parent="1" style="text;html=0;fillColor=none;strokeColor=none;align=left;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=14;fontColor=#172638;" value="ready" vertex="1">
+          <mxGeometry height="22" width="126" x="774" y="552" as="geometry" />
         </mxCell>
-        <mxCell id="core-exec" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.35428571;entryX=0;entryY=0.5;" target="exec">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="mem" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;" value="Память и стек&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;addr_sel, mem_data_sel, latch_req&lt;br&gt;mem_read, mem_write, stack_addr_sel&lt;br&gt;sp_sel, sp_latch&lt;/span&gt;" vertex="1">
-          <mxGeometry height="78.44" width="367.5" x="857.85" y="322.24" as="geometry" />
-        </mxCell>
-        <mxCell id="core-mem" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.60285714;entryX=0;entryY=0.5;" target="mem">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="status" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;" value="Статус и порты&lt;br&gt;&lt;span style=&quot;font-size:14px&quot;&gt;sr_sel, sr_write, IE_we, IE_in&lt;br&gt;saved_sr_sel, latch_saved_sr&lt;br&gt;port_out_write&lt;/span&gt;" vertex="1">
-          <mxGeometry height="78.44" width="367.5" x="857.85" y="414.46" as="geometry" />
-        </mxCell>
-        <mxCell id="core-status" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#518442;dashed=1;dashPattern=6 4;exitX=1;exitY=0.85142857;entryX=0;entryY=0.5;" target="status">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="state" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;arcSize=12;" value="&amp;nbsp;State register" vertex="1">
-          <mxGeometry height="79.5" width="409.5" x="362.25" y="604.2" as="geometry" />
-        </mxCell>
-        <mxCell id="state-current" edge="1" parent="1" source="state" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#000000;exitX=0.18;exitY=0;entryX=0.18;entryY=1;" target="core">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="state-next" edge="1" parent="1" source="core" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#000000;exitX=0.82;exitY=1;entryX=0.82;entryY=0;" target="state">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="current-label" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;align=right;fontSize=14;" value="Текущее состояние" vertex="1">
-          <mxGeometry height="42.4" width="200.55" x="231" y="535.3" as="geometry" />
-        </mxCell>
-        <mxCell id="next-label" parent="1" style="html=1;whiteSpace=wrap;fontFamily=Arial;fontSize=17;spacing=6;shape=text;strokeColor=none;fillColor=none;align=left;fontSize=14;" value="Следующее состояние" vertex="1">
-          <mxGeometry height="42.4" width="207.9" x="706.65" y="535.3" as="geometry" />
+        <mxCell id="cu_signal_ready" edge="1" parent="1" source="cu_in_ready" style="edgeStyle=none;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#202020;html=1;fontFamily=Arial;fontSize=14;fontColor=#172638;labelBackgroundColor=#ffffff;jumpStyle=arc;jumpSize=8;exitX=0.000000000;exitY=0.500000000;exitPerimeter=0;entryX=1.000000000;entryY=0.830357143;entryPerimeter=0;" target="cu_logic" value="">
+          <mxGeometry relative="1" y="-12" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
-  <diagram id="ak-lab4-3" name="3 · Cache">
+  <diagram id="ak-lab4-3" name="2 · Cache">
     <mxGraphModel dx="2140" dy="1411" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1470" pageHeight="804" background="#ffffff" math="0" shadow="0">
       <root>
         <mxCell id="0" />
